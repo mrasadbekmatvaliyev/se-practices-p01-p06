@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+P02-os-processes/child_output.txt
